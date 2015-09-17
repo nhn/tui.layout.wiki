@@ -1,4 +1,4 @@
-## Load all required files
+### Load all required files
 All of the required files should be loaded first.
 ```html
 ...
@@ -86,7 +86,7 @@ All of the required files should be loaded first.
 
 Make html structure. Each layout item have to have ID.
 
-## Apply layout component
+### Apply layout component
 
 #### Each group and child item options.
 
@@ -158,7 +158,7 @@ var layout = new ne.component.Layout({
 ```
 
 
-## You have to know before apply layout component
+### You have to know before apply layout component
 
 * The contents have to have ID.
 * The '{{}}' must exist in template.
@@ -174,7 +174,7 @@ var HTML = {
     };
 ```
 
-## Notices
+### Notices
 This component can be applied with the other FE component.<br>
 Every FE component have dependency with code-snippet. <br>
 So you have to check the code-snippet version.
