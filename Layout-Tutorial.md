@@ -109,7 +109,7 @@ Make html structure. Each layout item have to have ID.
 
 
 ```javascript
-var layout = new ne.component.Layout({
+var layout = new tui.component.Layout({
             grouplist: [
                 {
                     id: 'g1',
